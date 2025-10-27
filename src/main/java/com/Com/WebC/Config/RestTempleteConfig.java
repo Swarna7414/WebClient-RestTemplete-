@@ -10,7 +10,6 @@ import java.time.Duration;
 
 @Configuration
 public class RestTempleteConfig {
-
     @Bean
     public RestTemplate restTemplate(RestTemplateBuilder restTemplateBuilder){
         return restTemplateBuilder.connectTimeout(Duration.ofSeconds(500))

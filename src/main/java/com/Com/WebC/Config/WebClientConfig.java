@@ -13,10 +13,7 @@ public class WebClientConfig {
 
     @Bean
     public WebClient webClient(){
-        return WebClient.builder().baseUrl(url)
-                .defaultHeader("Content-Type","application/json")
-                .build();
+        return WebClient.builder().baseUrl(url).build();
     }
-
 
 }

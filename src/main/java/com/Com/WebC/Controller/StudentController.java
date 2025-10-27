@@ -47,4 +47,6 @@ public class StudentController {
     public ResponseEntity<Response> getStudentResponse(String email){
         return communicationService.hitWithExchange(email);
     }
+
+
 }

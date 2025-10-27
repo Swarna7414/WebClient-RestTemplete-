@@ -33,7 +33,7 @@ public class CommunicationService {
     }
 
     public Response getStudentHit(Long id){
-        String uri = baseurl+"/get/"+id;
+        String uri=UriComponentsBuilder.fromHttpUrl(baseurl).path("/get/{id}").buildAndExpand(id).toUriString();
         log.info(uri);
         return restTemplate.getForEntity(uri, Response.class,id).getBody();
     }
