@@ -17,6 +17,11 @@ public class StudentController {
     @Autowired
     private final CommunicationService communicationService;
 
+    @GetMapping("/Check")
+    public String checkWorking(){
+        return "Working ra Pilla Pumka";
+    }
+
     @PostMapping("/post")
     public ResponseEntity<Response> hitStudent(@RequestBody  Student student){
         return ResponseEntity.status(HttpStatus.CREATED).body(communicationService.HitCreateStudent(student));

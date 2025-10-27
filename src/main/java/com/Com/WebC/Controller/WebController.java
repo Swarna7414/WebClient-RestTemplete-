@@ -19,6 +19,12 @@ public class WebController {
     @Autowired
     private WebService webService;
 
+
+    @GetMapping("/Check")
+    public String checkWorking(){
+        return "Working ra Pumka";
+    }
+
     @PostMapping("/create")
     public Response hitStudent(@RequestBody Student student){
         Mono<Response> response =  webService.createStudent(student);
